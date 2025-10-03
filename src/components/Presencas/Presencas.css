@@ -1,0 +1,128 @@
+/* src/pages/Presencas/Presencas.css */
+
+.presencas-container {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.presencas-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.voltar-button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #4a90e2;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 20px;
+  transition: background 0.3s ease;
+}
+
+.voltar-button:hover {
+  background: #357abd;
+}
+
+.tabela-container {
+  overflow-x: auto;
+}
+
+.tabela-presencas {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabela-presencas th,
+.tabela-presencas td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.tabela-presencas th {
+  background: #f2f2f2;
+  font-weight: 600;
+}
+
+.tabela-presencas tr:hover {
+  background: #f9f9f9;
+}
+
+.status-presente {
+  color: #2ecc71;
+  font-weight: bold;
+}
+
+.status-falta {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+.status-outro {
+  color: #f39c12;
+  font-weight: bold;
+}
+
+.ver-questionario-button {
+  margin-left: 10px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #4a90e2;
+  color: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.3s ease, transform 0.1s ease-in-out;
+}
+
+.ver-questionario-button:hover {
+  background: #357abd;
+}
+
+.ver-questionario-button:active {
+  transform: scale(0.97);
+}
+
+.questionario-container {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f7f9fc;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.questionario-container h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.questao {
+  margin-bottom: 15px;
+}
+
+.questao p {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.questao ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.nenhuma-presenca {
+  text-align: center;
+  color: #666;
+  font-size: 16px;
+  margin-top: 20px;
+}
